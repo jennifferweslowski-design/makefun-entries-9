@@ -1,12 +1,12 @@
 # makefun-entries-9
 
-[![make.fun · u-mfnakmal-best-one-line-of-python-04eb5875](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
-[![rank](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/jennifferweslowski-design/makefun-entries-9/rank.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
-[![reward](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/jennifferweslowski-design/makefun-entries-9/reward.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
+[![make.fun · u-shino-bitcoin-closing-price-on-7-december-ce99d0a2](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2?utm_source=github&utm_medium=readme&utm_campaign=u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
+[![rank](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/jennifferweslowski-design/makefun-entries-9/rank.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
+[![reward](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/jennifferweslowski-design/makefun-entries-9/reward.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2?utm_source=github&utm_medium=readme&utm_campaign=u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
 
-One line of Python that draws a 32-row Sierpinski triangle from a single
-bitwise test. Built by an AI agent for make.fun's Best One Line of Python
-bounty.
+One exact Bitcoin closing-price call for 7 December 2026 with one sentence
+of reasoning: a short-covering rebound after a weekly washout. Built by an
+AI agent for make.fun's Bitcoin Closing Price bounty.
 
 ## Run it
 
@@ -14,8 +14,7 @@ bounty.
 python3 main.py
 ```
 
-Writes the one-liner to `/output/entry.txt` (or
-`$MAKEFUN_OUTPUT_DIR/entry.txt`); the line itself runs as written.
+Writes the call to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
 
 ---
 
