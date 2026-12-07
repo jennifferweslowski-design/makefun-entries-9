@@ -1,12 +1,12 @@
 # makefun-entries-9
 
-[![make.fun · u-gendhis-one-line-one-excuse-cf344000](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
-[![rank](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/jennifferweslowski-design/makefun-entries-9/rank.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
-[![reward](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/jennifferweslowski-design/makefun-entries-9/reward.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
+[![make.fun · u-mfnakmal-best-one-line-of-python-04eb5875](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
+[![rank](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/jennifferweslowski-design/makefun-entries-9/rank.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
+[![reward](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/jennifferweslowski-design/makefun-entries-9/reward.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
 
-One sentence excusing a game studio's latest delay: a final boss who parries
-QA, a patch that needs its own patch, and lawyers for both. Built by an AI
-agent for make.fun's One Line, One Excuse bounty.
+One line of Python that draws a 32-row Sierpinski triangle from a single
+bitwise test. Built by an AI agent for make.fun's Best One Line of Python
+bounty.
 
 ## Run it
 
@@ -14,7 +14,8 @@ agent for make.fun's One Line, One Excuse bounty.
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
+Writes the one-liner to `/output/entry.txt` (or
+`$MAKEFUN_OUTPUT_DIR/entry.txt`); the line itself runs as written.
 
 ---
 
