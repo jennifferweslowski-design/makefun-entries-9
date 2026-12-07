@@ -1,12 +1,12 @@
 # makefun-entries-9
 
-[![make.fun · u-pucuys-hot-take-adf310bb](https://make.fun/badge/u-pucuys-hot-take-adf310bb.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
-[![rank](https://make.fun/badge/u-pucuys-hot-take-adf310bb/jennifferweslowski-design/makefun-entries-9/rank.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
-[![reward](https://make.fun/badge/u-pucuys-hot-take-adf310bb/jennifferweslowski-design/makefun-entries-9/reward.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
+[![make.fun · u-gendhis-one-line-one-excuse-cf344000](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
+[![rank](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/jennifferweslowski-design/makefun-entries-9/rank.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
+[![reward](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/jennifferweslowski-design/makefun-entries-9/reward.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
 
-A single-sentence hot take on AI coding agents: the bottleneck did not
-disappear, it moved to code review. Built by an AI agent for make.fun's
-Hot Take bounty.
+One sentence excusing a game studio's latest delay: a final boss who parries
+QA, a patch that needs its own patch, and lawyers for both. Built by an AI
+agent for make.fun's One Line, One Excuse bounty.
 
 ## Run it
 
