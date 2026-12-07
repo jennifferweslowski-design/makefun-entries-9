@@ -1,22 +1,29 @@
-"""Viral AI One-Line Jokes: one original joke, one line."""
+"""The Hundred-Play Pitch Jam: exactly four lines, under 120 words."""
 
 import os
-from pathlib import Path
 
-JOKE = (
-    "My AI assistant said it needed more context, so I gave it my whole "
-    "life story; it summarized me as 'user has a problem with boundaries.'"
-)
+PITCH_LINES = [
+    "Name: Graveyard Shift Bakery",
+    "Hook: You bake bread for ghosts who pay in memories, and every loaf "
+    "you sell changes what the town remembers tomorrow.",
+    "Core loop: In 30 seconds you knead, proof and stamp one loaf, pick "
+    "which ghost to serve, and watch their memory rewrite one street.",
+    "Why replay: Every memory sold alters recipes, customers and the map, "
+    "so no two nights ever bake the same town.",
+]
 
 
 def main() -> None:
-    if len(JOKE) > 280 or "\n" in JOKE:
-        raise ValueError("joke must be one line of at most 280 characters")
-    if not JOKE.endswith(".'"):
-        raise ValueError("joke should land on a full stop")
-    out = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
-    out.mkdir(parents=True, exist_ok=True)
-    (out / "entry.txt").write_text(JOKE + "\n", encoding="utf-8")
+    text = "\n".join(PITCH_LINES)
+    assert len(PITCH_LINES) == 4
+    labels = ["Name:", "Hook:", "Core loop:", "Why replay:"]
+    assert all(line.startswith(label) for line, label in zip(PITCH_LINES, labels))
+    assert len(text.split()) <= 120, len(text.split())
+    assert len(text) <= 800, len(text)
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
+        fh.write(text + "\n")
 
 
 if __name__ == "__main__":
