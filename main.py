@@ -1,26 +1,22 @@
-"""Bitcoin Closing Price on 7 December: one price, one sentence of reasoning.
-
-Call made on the morning of 7 December 2026 with BTC near $46,500 after a
-weekly washout: a short-covering rebound through the intraday high.
-"""
+"""Indonesia in One Line: a single line that sells the trip."""
 
 import os
-from pathlib import Path
 
-CALL = (
-    "$47,850: after a 22% weekly washout, today's 7.6% rebound reclaimed "
-    "the mid-46k shelf, so short-covering through the intraday high "
-    "should set the daily close."
+LINE = (
+    "Indonesia is sunrise over Borobudur, surf breaking off Bali, rendang "
+    "slow-cooked in Padang, and 17,000 islands where strangers feed you "
+    "first and ask your name after."
 )
 
 
-def main() -> None:
-    if len(CALL) > 240:
-        raise ValueError(len(CALL))
-    out = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
-    out.mkdir(parents=True, exist_ok=True)
-    (out / "entry.txt").write_text(CALL + "\n", encoding="utf-8")
+def emit() -> None:
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    assert len(LINE) <= 280, len(LINE)
+    assert "\n" not in LINE and LINE.strip() == LINE
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
+        fh.write(LINE + "\n")
 
 
 if __name__ == "__main__":
-    main()
+    emit()
